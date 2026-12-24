@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4c77a"/><stop offset=".55" stop-color="#e9925a"/><stop offset="1" stop-color="#8a5a6a"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7d8f"/><stop offset="1" stop-color="#123a4a"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fbf8a"/><stop offset=".6" stop-color="#2f8a63"/><stop offset="1" stop-color="#1c5a42"/></linearGradient>
+<linearGradient id="belly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2e3a6"/><stop offset="1" stop-color="#c9b06a"/></linearGradient>
+</defs>
+<rect width="320" height="210" fill="url(#sky)"/>
+<circle cx="250" cy="70" r="26" fill="#ffe9b0" opacity=".85"/>
+<rect y="118" width="320" height="92" fill="url(#sea)"/>
+<!-- back coil -->
+<path d="M40 132 C55 92 95 92 110 132" fill="none" stroke="#1c5a42" stroke-width="20" stroke-linecap="round"/>
+<path d="M40 132 C55 92 95 92 110 132" fill="none" stroke="url(#body)" stroke-width="16" stroke-linecap="round"/>
+<path d="M58 104 l6 -10 l4 9 l6 -11 l4 10 l6 -10 l3 10" fill="#c24a3a" stroke="#7a2a22" stroke-width="1"/>
+<!-- tail -->
+<path d="M18 134 C14 120 22 110 30 116 C24 120 24 128 30 134 Z" fill="#2f8a63" stroke="#1c5a42" stroke-width="2"/>
+<!-- neck rising -->
+<path d="M150 136 C150 92 176 58 214 52" fill="none" stroke="#1c5a42" stroke-width="26" stroke-linecap="round"/>
+<path d="M150 136 C150 92 176 58 214 52" fill="none" stroke="url(#body)" stroke-width="21" stroke-linecap="round"/>
+<path d="M158 132 C158 98 178 72 206 64" fill="none" stroke="url(#belly)" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+<!-- fin along neck -->
+<path d="M146 112 l-12 -6 l12 -4 l-11 -9 l13 -2 l-8 -11 l14 2 l-4 -12 l13 7 l1 -12 l10 10" fill="#c24a3a" stroke="#7a2a22" stroke-width="1.2" stroke-linejoin="round"/>
+<!-- head -->
+<path d="M196 38 C214 26 244 30 262 44 C270 50 268 58 258 60 L230 62 C222 66 208 68 198 62 C188 56 188 44 196 38 Z" fill="url(#body)" stroke="#1c5a42" stroke-width="2.5"/>
+<path d="M232 60 C244 64 256 66 262 62 C256 72 236 74 224 68 Z" fill="#7a2a22" stroke="#1c5a42" stroke-width="2"/>
+<path d="M236 61 l3 6 l3 -5 l3 6 l3 -5 l3 5 l3 -5" fill="#fff8e0" stroke="#bbb" stroke-width=".6"/>
+<path d="M200 36 l-10 -14 l16 8 Z M212 32 l-4 -18 l12 14 Z" fill="#c24a3a" stroke="#7a2a22" stroke-width="1.2"/>
+<circle cx="226" cy="44" r="6.5" fill="#ffe14a" stroke="#1c5a42" stroke-width="2"/>
+<ellipse cx="227" cy="44" rx="1.8" ry="4.6" fill="#1a1a1a"/>
+<circle cx="256" cy="48" r="1.6" fill="#1c5a42"/>
+<!-- splash & waves -->
+<g fill="#cfeff2" opacity=".9"><path d="M134 136 q8 -12 16 0 q8 -14 18 0 z"/><path d="M30 136 q6 -8 12 0 q6 -9 14 0 z"/><path d="M96 136 q6 -9 12 0 q7 -10 14 0 z"/></g>
+<g fill="none" stroke="#7fc3cc" stroke-width="2" opacity=".7"><path d="M0 150 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/><path d="M0 172 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" opacity=".6"/></g>
+<!-- little fishing boat with net line -->
+<g transform="translate(250 150)">
+<path d="M-30 0 L30 0 L22 14 L-22 14 Z" fill="#8a5a32" stroke="#4a2c14" stroke-width="2"/>
+<rect x="-30" y="-2" width="60" height="4" fill="#b07a44"/>
+<line x1="0" y1="0" x2="0" y2="-42" stroke="#4a2c14" stroke-width="3"/>
+<path d="M2 -40 L26 -10 L2 -10 Z" fill="#f2e6c8" stroke="#b9a578" stroke-width="1.2"/>
+<circle cx="-14" cy="-7" r="5" fill="#e8b48a"/><rect x="-18" y="-3" width="8" height="5" fill="#3f7fd6"/>
+<path d="M-18 -9 l-6 -10" stroke="#4a2c14" stroke-width="2"/>
+</g>
+<path d="M228 140 C214 120 196 96 178 76" fill="none" stroke="#f2e6c8" stroke-width="1.5" stroke-dasharray="4 3"/>
+</svg>
